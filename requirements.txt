@@ -1,0 +1,8 @@
+streamlit
+pandas
+altair
+torch
+transformers
+PyPDF2
+python-docx
+reportlab
